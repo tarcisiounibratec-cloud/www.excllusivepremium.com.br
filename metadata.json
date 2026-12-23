@@ -1,0 +1,6 @@
+{
+  "name": "Excllusive Embelezamento Automotivo",
+  "description": "Plataforma oficial da Excllusive Embelezamento Automotivo em João Pessoa, PB. Serviços de PPF, polimento técnico, vitrificação cerâmica, lavagem premium, agendamento direto, histórico de atendimento e assistente 24h.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
